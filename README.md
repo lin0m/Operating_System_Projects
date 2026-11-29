@@ -4,14 +4,12 @@ This repository contains the projects from my operating systems class.
 
 | Project | Description |
 | ---- | --- |
-| custom shell | A custom shell that runs both custom commands and original linux commands using execvp(). The project
-showcases the use of multiple processes using fork(). |
+| custom shell | A custom shell that runs both custom commands and original linux commands using execvp(). The project showcases the use of multiple processes using fork(). |
 | multi-level feedback queue scheduler | A custom scheduler with three queues of different priority. Features process promotion
 and demotion based on maximum wait time and maximum run time. |
 | producer-consumer simulation | An interactive simulation featuring multiple producer and consumer threads fighting for
 resources. The project showcases multi-threading and mutex locks. |
-| custom driver | A custom kernel module and user application pair. The module is mounted and then used by the user
-space application. |
+| custom driver | A custom kernel module and user application pair. The module is mounted and then used by the user space application. |
 
 ## Custom Shell
 Pepe OS features 5 original custom commands as well as one overwritten command for a total of 6 custom commands.
@@ -21,9 +19,7 @@ Pepe OS features 5 original custom commands as well as one overwritten command f
 | help | Prints a list of all custom commands and their description. |
 | froggy | A command that overwrites the linux man command. |
 | pepe | Prints a ASCI picture of pepe the frog. |
-| oppenheimer | A fancier version of the exit command. First gets a password from the user without showing the
-password on the screen; the same way real linux commands do. If the password is correct, it proceeds to exit the
-shell in an explosive way. |
+| oppenheimer | A fancier version of the exit command. First gets a password from the user without showing the password on the screen; the same way real linux commands do. If the password is correct, it proceeds to exit the shell in an explosive way. |
 | inception | This command suspends Pepe OS and starts Dream OS. Dream OS is actually a second shell with its own custom commands inspired by the movie Inception (since it's a shell runing inside another shell). |
 | exit | Exits the custom shell. |
 
