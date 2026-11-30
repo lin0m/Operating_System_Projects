@@ -23,37 +23,37 @@ Pepe OS features 5 original custom commands as well as one overwritten command f
 
 <br>
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/pepeos%20startup%20and%20close.png" alt="demo of the Pepe OS custom commands: help, pepe, and exit" width="75%"><br>
-*The screenshot above demonstrates the startup screen when launching Pepe OS as well as the help and exit commands.*
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/pepeos%20startup%20and%20close.jpeg" alt="demo of the Pepe OS custom commands: help, pepe, and exit" width="75%"><br>
+*Pepe OS startup screen as well as Pepe OS runing the help and exit commands.*
 
 <br>
 <br>
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/pepeos%20executing%20linux%20commands.png" alt="demo of Pepe OS running linux commands" width="75%"><br>
-*The screenshot above demonstrates Pepe OS running regular linux commands.*
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/pepeos%20executing%20linux%20commands.jpeg" alt="demo of Pepe OS running linux commands" width="75%"><br>
+*Pepe OS running regular linux commands.*
 
 <br>
 <br>
 
 <img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/pepeos%20custom%20command%20demo.gif" alt="demo of the Pepe OS custom command oppenheimer" width="60%"><br>
-*The gif above demonstrates Pepe OS running the oppenheimer command. Notice that the user is prompted to enter the password which is 4310, but it is not shown in the terminal, just like real linux commands.*
+*Pepe OS running the oppenheimer command. Notice that the user is prompted to enter the password which is 4310, but it is not shown in the terminal, just like real linux commands.*
 
 <br>
 <br>
 
-The screenshots below showcase my favorite command. The inception command creates an entirely new shell called Dream OS. This shell comes with its own seperate set of custom commands. Granted, most of the custom commands are just a custom message letting the user know that they can't run the commands from Pepe OS. The only original command is the kick command which exits Dream OS and returns the user to Pepe OS. The kick command is a reference to the movie inception where dunking someone in water allows them to exit one dream and return to the dream on layer up. Dream OS also supports the full range of linux commands.
+Below I showcase my favorite command. The inception command creates a new shell called Dream OS inside the current shell. Inspired by the movie Inception, Dream OS has a seperate set of custom commands and is a shell within a shell. The kick command is a reference to the movie, where dunking someone in water allows them to exit one dream and return to the dream one layer up. Dream OS also supports the full range of linux commands.
 
 <br>
 <br>
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/dreamos%20startup.png" alt="demo of Dream OS starting up" width="75%"><br>
-*The screenshot above demonstrates Pepe OS running the inception command. Inspired by the movie Inception, this command starts up a new shell (Dream OS) inside Pepe OS. A shell within a shell.*
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/dreamos%20startup.jpeg" alt="demo of Dream OS starting up" width="75%"><br>
+*Pepe OS running the inception command. Inspired by the movie Inception, it creates a shell within a shell.*
 
 <br>
 <br>
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/dreamos%20custom%20commands.png" alt="demo of Dream OS custom commands" width="75%"><br>
-*The screenshot above demonstrates Dream OS custom commands.*
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/dreamos%20custom%20commands.jpeg" alt="demo of Dream OS custom commands" width="75%"><br>
+*Dream OS custom commands.*
 
 <br>
 <br>
@@ -66,16 +66,16 @@ I'm really proud of the function that prints and visualizes each queue. Each pro
 <br>
 <br>
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/multi-level%20feedback%20queue%20screenshot%201.png"
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/multi-level%20feedback%20queue%20screenshot%201.jpeg"
 alt="A snapshot of the first 3 rounds of the scheduler " width="75%"><br>
-*A snapshot of the first 3 rounds of the multi-level feedback queue scheduler. In the first 3 rounds, only the 2 processes in the high priority queue are worked on.*
+*First 3 rounds of the multi-level feedback queue scheduler. The processes in the high priority queue are worked on.*
 
 <br>
 <br>
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/multi-level%20feedback%20queue%20screenshot%202.png"
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main//operating_system_projects/multi-level%20feedback%20queue%20screenshot%202.jpeg"
 alt="A snapshot of the next 3 rounds of the scheduler " width="75%"><br>
-*A snapshot of the next 3 rounds of the multi-level feedback queue scheduler. The processes in the medium priority queue are promoted to high priority and the processes in the low priority queue are promoted to medium priority. One process in the high priority queue is demoted to medium priority.*
+*Next 3 rounds of the multi-level feedback queue scheduler. Processes in the medium priority queue are promoted to high priority and the processes in the low priority queue are promoted to medium priority. One process in the high priority queue is demoted to medium priority.*
 
 <br>
 <br>
