@@ -127,3 +127,18 @@ alt="Consumers leaving waitlist" width="75%"><br>
 <br>
 
 ## Custom Driver
+A custom character device kernel module and a custom user space application that uses the module. 
+
+<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/linux%20driver%20mounting%20and%20unmounting.jpeg"
+alt="Loading and unloading of the module" width="75%"><br>
+*The linux kernel module is loaded. The device registration is verified and the assigned major device number is retrieved. A character device file is created using the major device number 240. Its permissions are modified to allow access from the user space. The module is then unloaded. The kernel log is read to verify the initialization and cleanup functions executed successfully.*
+
+<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/writing%20and%20reading%20from%20driver.jpeg"
+alt="User application writing and reading from driver" width="75%"><br>
+*The user space application writing and then reading from the driver.*
