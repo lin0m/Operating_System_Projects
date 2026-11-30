@@ -41,7 +41,7 @@ Pepe OS features 5 original custom commands as well as one overwritten command f
 <br>
 <br>
 
-Below I showcase my favorite command. The inception command creates a new shell called Dream OS inside the current shell. Inspired by the movie Inception, Dream OS has a seperate set of custom commands and is a shell within a shell. The kick command is a reference to the movie, where dunking someone in water allows them to exit one dream and return to the dream one layer up. Dream OS also supports the full range of linux commands.
+Below I showcase my favorite command. The inception command creates a new shell called Dream OS inside the current shell. Inspired by the movie Inception, Dream OS has a seperate set of custom commands and also supports the full range of linux commands. The kick command is a reference to the movie, where dunking someone in water allows them to exit one dream and return to the dream one layer up.
 
 <br>
 <br>
@@ -59,7 +59,7 @@ Below I showcase my favorite command. The inception command creates a new shell 
 <br>
 
 ## Multi-Level Feedback Queue Scheduler
-This custom scheduler uses three queues: a high priority queue, a medium priority queue, and a low priority queue. The queues are implemented using linked lists. The scheduler performs round robin scheduling on the highest priority queue that contains a process; runing each process for x amount of time units. The struct for each process keeps track of the process' total run time and wait time. After a process reaches the maximum wait time, it is promoted to a higher priority queue. Similarly, after a process reaches the maximum run time, it is demoted to a lower priority queue.
+This custom scheduler uses three queues: a high priority queue, a medium priority queue, and a low priority queue. The queues are implemented using linked lists. The scheduler performs round robin scheduling on the highest priority queue that contains a process; runing each process for x amount of time units. Each process' total run time and wait time is monitored. Once a process reaches the maximum wait time, it is promoted to a higher priority queue. Similarly, after a process reaches the maximum run time, it is demoted to a lower priority queue.
 
 I'm really proud of the function that prints and visualizes each queue. Each process is printed as a rectangular cell. Each process' cell has its own color and contains the process ID number and process size inside. Furthermore, each cell has length proportional to the process' size. As the scheduler runs, the processes shrink and are moved from the front of the queue on the left to the back of the queue on the right. Many tireless hours went into getting the visualization just right.
 
@@ -86,5 +86,44 @@ Only the first 6 rounds of the scheduler are shown since many more screenshots w
 <br>
 
 ## Producer-Consumer Simulation
+In this simulation, producers and consumers fight for control of the same resource. Each producer and consumer is its own thread. At the start, the user is prompted to choose the number of producers, consumers, production rate, and consumption rate, meaning that multiple runs produce different results. Mutex locks are used to prevent resource contention. Lastly, producers enter the producer waitlist when the max stock is reached and consumers enter the consumer waitlist when there is no available stock. The screenshots below demonstrate how different producer and consumer configurations across different runs affect the simulation.
+
+<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/consumers%20depleating%20stock.jpeg"
+alt="Consumers depleting stock" width="75%"><br>
+*Consumers depleting stock*
+
+<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/consumers%20entering%20waitlist.jpeg"
+alt="Consumers entering waitlist" width="75%"><br>
+*Consumers entering waitlist*
+
+<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/producers%20filling%20stock.jpeg"
+alt="Producers filling stock" width="75%"><br>
+*Producers filling stock*
+
+<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/producers%20entering%20waitlist.jpeg"
+alt="Producers entering waitlist" width="75%"><br>
+*Producers entering waitlist*
+
+<br>
+<br>
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/operating_system_projects/consumers%20leaving%20waitlist%20pt1.jpeg"
+alt="Consumers leaving waitlist" width="75%"><br>
+*Consumers leaving waitlist*
+
+<br>
+<br>
 
 ## Custom Driver
